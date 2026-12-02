@@ -101,6 +101,7 @@ Cached results are in `data/results/` (answers, judgments, training logs), so no
 - **Training results are from one fold** (20 test patients, 60 questions). A full 5-fold run would tighten the intervals; the direction (style moves, accuracy doesn't) is already clear on the measures with CIs that exclude zero.
 - **Thresholds are choices, not clinical rules:** trend (±10% of the reference-range width, R² 0.5), "good enough" for a preference pair (judge accuracy and safety ≥ 4, no failed checks).
 - **DPO hyperparameters** were fixed before training; one change (2 to 1 epoch, reference log-probs precomputed) was made from fold-0 training loss alone (0.69 to 0.12 within a third of an epoch), before any test answer existed. Logged in `data/pairs/dpo_settings_CHANGELOG.txt`.
+- **Facts use MIMIC's lab names** ("Calcium, Total", and MIMIC's own spelling "Asparate Aminotransferase"). Plain names would read better; they were kept so the deployed text matches the text that was evaluated.
 - **Licenses:** Qwen2.5-0.5B and 1.5B are Apache 2.0; check the 3B license before any non-research use.
 
 ## Data
