@@ -1,0 +1,7 @@
+# Minimal runtime for the API with the facts / Claude backends (no torch).
+pandas
+numpy
+fastapi
+uvicorn
+anthropic
+python-dotenv

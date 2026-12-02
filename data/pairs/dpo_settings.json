@@ -1,0 +1,13 @@
+{
+ "beta": 0.1,
+ "learning_rate": 5e-05,
+ "epochs": 1,
+ "batch_size": 2,
+ "grad_accum": 4,
+ "max_length": 1536,
+ "lora_r": 16,
+ "lora_alpha": 32,
+ "lora_dropout": 0.05,
+ "seed": 42,
+ "precompute_ref": true
+}

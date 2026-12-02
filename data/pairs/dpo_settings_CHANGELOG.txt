@@ -1,0 +1,1 @@
+epochs 2 -> 1 and precompute_ref added on 2026-12-01 after fold-0 arm A training loss fell to 0.12 by step 10 (~0.36 epoch) at ~55 s/step; decided from training loss only, before any test answers.

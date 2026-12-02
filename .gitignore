@@ -1,0 +1,12 @@
+data/fhir/
+data/memory.db*
+data/splits_old.json
+data/pairs/fold*.json
+models/
+*.ipynb_checkpoints
+__pycache__/
+.pytest_cache/
+.env
+.venv/
+.python-version
+.DS_Store

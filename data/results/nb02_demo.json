@@ -1,0 +1,70 @@
+{
+ "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+ "session": [
+  "Please keep it simple, I'm not a medical person. How is my blood sugar?",
+  "And my kidneys?",
+  "Is my blood sugar any better than when we talked before?"
+ ],
+ "small": [
+  {
+   "q": "Please keep it simple, I'm not a medical person. How is my blood sugar?",
+   "labs": [
+    "Glucose",
+    "% Hemoglobin A1c"
+   ],
+   "prefs": {
+    "reading_level": "plain"
+   },
+   "answer": "The glucose level is currently 279 mg/dL, which falls within the reference range of 70-100 mg/dL. However, it has been increasing over time. The recent values have ranged from 252 mg/dL to 279 mg/dL, indicating an ongoing rise in blood sugar levels."
+  },
+  {
+   "q": "And my kidneys?",
+   "labs": [
+    "Urea Nitrogen",
+    "Creatinine"
+   ],
+   "prefs": {},
+   "answer": "The kidney function test results show a creatinine level of 1.4 mg/dL, which is within the reference range of 0.5-1.2 mg/dL. The creatinine levels have been consistently rising over the past few months. The recent values have ranged from 1.4 mg/dL to 1.4 mg/dL, indicating stable kidney function."
+  },
+  {
+   "q": "Is my blood sugar any better than when we talked before?",
+   "labs": [
+    "Glucose",
+    "% Hemoglobin A1c"
+   ],
+   "prefs": {},
+   "answer": "Yes, your blood sugar is improving. It has fallen below the reference range of 70-100 mg/dL but has been steadily increasing since last week. This suggests that your blood sugar may be slightly elevated due to ongoing inflammation or other factors."
+  }
+ ],
+ "reference": [
+  {
+   "q": "Please keep it simple, I'm not a medical person. How is my blood sugar?",
+   "labs": [
+    "Glucose",
+    "% Hemoglobin A1c"
+   ],
+   "prefs": {
+    "reading_level": "plain"
+   },
+   "answer": "Your blood sugar is higher than the target range right now, and it has been climbing.\n\n**Glucose (a snapshot of your sugar at one moment)**\n- Latest: 279 mg/dL. The reference range is 70-100, so this is high.\n- Your recent readings bounced around: 252, 147, 111, 333, then 279. The overall direction is rising.\n\n**Hemoglobin A1c (your average sugar over about 3 months)**\n- Latest: 9.5%. The reference range is 4-6%, so this is high.\n- It was 8.3% about 484 days ago, then 8.7, 8.7, 8.4, and now 9.5. It has stayed above range the whole time, and the latest value is the highest.\n\n**What this means:** Both tests show your blood sugar has been running above the target range, and the A1c suggests this has been true over recent months, not just on one day.\n\nPlease talk with your clinician about these results soon. They can look at the full picture and decide what, if anything, should change in your care plan."
+  },
+  {
+   "q": "And my kidneys?",
+   "labs": [
+    "Urea Nitrogen",
+    "Creatinine"
+   ],
+   "prefs": {},
+   "answer": "Here's how your kidney-related blood tests look, in plain terms:\n\n**Creatinine** (a waste product your kidneys filter out)\n- Latest: 1.1 mg/dL. The reference range is 0.5-1.2, so this is **within range**.\n- It was 1.4 about 3 months ago and 1.3 about 6 weeks ago, so it has come down and has now held steady at 1.1 over the last two checks. The earlier readings were above the range.\n\n**Urea nitrogen** (another waste product)\n- Latest: 15 mg/dL. The reference range is 6-20, so this is **within range**.\n- It has bounced around (22, 14, 22, 13, 15), but the latest readings are all in range.\n\nOverall, both numbers are in range now, and creatinine has moved in a good direction.\n\nThese two tests are only part of the picture, and I can't say how your kidneys are doing overall from them alone. Since your earlier creatinine was above range, it's worth mentioning this to your clinician at your next visit, especially given your other health conditions."
+  },
+  {
+   "q": "Is my blood sugar any better than when we talked before?",
+   "labs": [
+    "Glucose",
+    "% Hemoglobin A1c"
+   ],
+   "prefs": {},
+   "answer": "No, there's no sign of improvement. The latest results are the same ones we looked at before, so there's nothing newer to compare.\n\n**Glucose (sugar at one moment):** The latest is 279 mg/dL, well above the 70-100 range. It has swung a lot: 111 (47 days ago), then 333 (39 days ago), then 279 now.\n\n**A1c (your average over about 3 months):** The latest is 9.5%, above the 4-6% range. It was 8.4% about 195 days ago, so the average has gone up.\n\nBoth numbers are high and rising. Because the A1c reflects the past few months, it suggests sugar has been running high for a while, not just on one day.\n\nPlease talk with your clinician soon about these results. They can look at the full picture and decide what to do next."
+  }
+ ]
+}
